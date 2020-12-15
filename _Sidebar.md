@@ -11,3 +11,14 @@
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/enable-os-authentication-AR">تمكين مصادقة نظام التشغيل</a></li>
 </ul>
 </details>
+
+<details>
+<summary>Portuguese (Brazil)</summary>
+<ul>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/enable-os-authentication-PT-BR">Habilitar autenticação de SO</a></li>
+</ul>
+</details>
+
+
+
+https://github.com/ArcGIS/insights-connector-guide/wiki/enable-os-authentication-PT-BR
