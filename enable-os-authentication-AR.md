@@ -24,31 +24,46 @@
 <li dir='rtl' align='right'><p>اختر حساب مجال لمنح التفويض له.</p>
 <p>من أفضل الممارسات استخدام حساب مجال بكلمة مرور لا تنتهي صلاحيتها.</p>
 </li>
-<li dir='rtl' align='right'قم بإنشاء <a href="https://links.esri.com/microsoft-spn">اسم الخدمة الأساسي (SPN)</a> على جهاز ArcGIS Server باستخدام الأمر التالي: </li>
-
+<li dir='rtl' align='right'><p>قم بإنشاء <a href="https://links.esri.com/microsoft-spn">اسم الخدمة الأساسي (SPN)</a> على جهاز ArcGIS Server باستخدام الأمر التالي:</p>
 <p dir='ltr' align='right'><code>setspn -s http/ computerName userName</code></p>
-
 <p dir='rtl' align='right'>حيث:</p>
-<ul dir='rtl' align='right'>><li><code>computerName</code> هو اسم المجال المؤهل بالكامل (FQDN) من جهاز ArcGIS Server (على سبيل المثال، servername.domain.com)</li>
+<ul dir='rtl' align='right'>
+<li><code>computerName</code> هو اسم المجال المؤهل بالكامل (FQDN) من جهاز ArcGIS Server (على سبيل المثال، servername.domain.com)</li>
 <li><code>userName</code> هو اسم مستخدم المجال الذي تم إنشاؤه بأذونات التفويض.</li>
 </ul>
 <p dir='rtl' align='right'>لاحظ SPN للخطوات اللاحقة.</p>
 </li>
-<li></li>
-<li></li>
-<li></li>
+
+<li dir='rtl' align='right'><p>في الدليل النشط على الجهاز ArcGIS Server، قم بتحرير الخصائص لتثق في قيام المستخدم بتفويض خدمات (MSSQLSvc) SQL Server في المجال الذي تريد أن يصل المستخدمون إليه.</p>
+<p>يجب استخدام الخصائص التالية:</p>
+<ul>
+<li><b>ثق في المستخدم للتفويض لخدمات محددة فقط</b></li>
+<li><b>استخدم أي بروتوكول مصادقة</b></li>
+</ul>
+</li>
+<li dir='rtl' align='right'><p dir='rtl' align='right'>إنشاء علامة تبويب رئيسية لمجال المستخدم المحدد.</p>
+<p dir='rtl' align='right'>لإنشاء علامة تبويب رئيسية، يجب على مسؤول المجال تشغيل أوامر<a href="https://links.esri.com/microsoft-ktpass">ktpass التالية</a>:</p>
+<p dir='ltr' align='right'><code>ktpass /out <krb5.keytab file location> /princ <SPN> /mapuser <delegationUsername> /pass <delegationPassword> /crypto all /ptype KRB5_NT_PRINCIPAL /mapop set</code></p>
+<p dir='rtl' align='right'>حيث:</p>
+<ul>
+<li><code>SPN</code> هو SPN الذي تم إنشاؤه في الخطوة السابقة.</li>
+<li><code>delegationUsername</code> هو اسم المستخدم لحساب التفويض المختار.</li>
+<li><code>delegationPassword</code> هي كلمة المرو لحساب التفويض المختار.</li>
+</ul>
+<p dir='rtl' align='right'>استخدم كتلة التعليمات البرمجية التالية كمثال:</p>
+<p dir='ltr' align='right'><code>ktpass /out C:\Windows\krb5.keytab /princ http/computer.example.com@EXAMPLE.COM /mapuser delegationUserName /pass pa$$word /crypto all /ptype KRB5_NT_PRINCIPAL /mapop set</code></p>
+</li>
+<li dir='rtl' align='right'><p>تأكد من تحديد موقع علامة التبويب الرئيسية في ملف تكوين Kerberos. يجب وجود ملف تكوين Kerberos في أحد المسارات التالية:</p>
+<ul>
+<li>Windows: C:\Windows\krb5.ini</li>
+<li>Linux: /etc/krb5.conf</li>
+</ul>
+<p>قم بإدراج موقع ملف علامة التبويب الرئيسية في الملف krb5.ini أو krb5.conf في سطر باستخدام التنسيق التالي:</p>
+<ul>
+<li>Windows: default_keytab_name = file: C:\Windows\krb5.keytab</li>
+<li>Linux: default_keytab_name=file:/etc/krb5.keytab</li>
+</ul>
+</li>
 </ol>
 
-<p dir='rtl' align='right'></p>
-
-<p dir='rtl' align='right'></p>
-
-<p dir='rtl' align='right'></p>
-
-<p dir='rtl' align='right'></p>
-
-
-
-
-
-
+> <p dir='rtl' align='right'>ملاحظة:‏<br>في حالة عدم وجود تكوين Kerberos، يمكن إنشاء واحد بواسطة مسؤول المجال. للمزيد من المعلومات, راجع <a href="https://links.esri.com/create-kerberos-config-file">إنشاء ملف التكوين Kerberos</a>.</p>
