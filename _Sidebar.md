@@ -33,3 +33,10 @@
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-DE">Gewähren der Berechtigung "Grant delegation" für den Windows-Domänenbenutzer</a></li>
 </ul>
 </details>
+
+<details>
+<summary>Italiano (Italian)</summary>
+<ul>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-IT">Concedere delega all'utente di dominio Windows</a></li>
+</ul>
+</details>
