@@ -4,9 +4,9 @@
 
 The following prerequisites are required before OS authentication can be used to create a database connection:
 
-- Your Insights deployment must be updated to Insights 2020.2 or later. 
-- The domain user must be granted delegation by the domain administrator.
-- ArcGIS Enterprise must be configured to use [Integrated Windows Authentication](https://enterprise.arcgis.com/en/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (required for Insights in ArcGIS Enterprise only).
+*  Your Insights deployment must be updated to Insights 2020.2 or later. 
+*  The domain user must be granted delegation by the domain administrator.
+*  ArcGIS Enterprise must be configured to use [Integrated Windows Authentication](https://enterprise.arcgis.com/en/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (required for Insights in ArcGIS Enterprise only).
 
 The domain administrator must grant delegation to a domain user. The domain user's account is used to delegate trust to other domain users.
 
@@ -50,12 +50,12 @@ Use the following steps to grant delegation to a domain user:
 
 5. Ensure that the key tab location is specified in the Kerberos configuration file. The Kerberos configuration file must be located in one of the following paths:
 
-   * Windows: C:\Windows\krb5.ini
-   * Linux: /etc/krb5.conf
+   * Windows: `C:\Windows\krb5.ini`
+   * Linux: `/etc/krb5.conf`
 
 List the key tab file location in the krb5.ini or krb5.conf file in a line using the following format:
 
-   * Windows: default_keytab_name = file: C:\Windows\krb5.keytab
-   * Linux: default_keytab_name=file:/etc/krb5.keytab
+   * Windows: `default_keytab_name = file: C:\Windows\krb5.keytab`
+   * Linux: `default_keytab_name=file:/etc/krb5.keytab`
 
 > Note:<br>If the Kerberos configuration does not exits, one can be created by the domain administrator. For more information, see [Creating a Kerberos configuration file](https://links.esri.com/create-kerberos-config-file).
