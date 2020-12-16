@@ -1,18 +1,12 @@
-# Enable OS authentication
-
-> Note: <br>OS authentication is currently available on Windows operating systems. OS authentication is not available in Insights desktop for macOS.
+# Grant delegation to the Windows domain user
 
 [Database connections](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm) to Microsoft SQL Server databases have two possible authentication methods: SQL Server authentication and Windows authentication. SQL Server authentication uses a SQL Server user name and password to authenticate. Windows authentication uses a local Windows user account or trusted domain account.
 
-SQL Server relies on Windows to authenticate the Windows user accounts.
+The following prerequisites are required before [OS authentication](https://doc.arcgis.com/en/insights/latest/administer/enable-os-authentication.htm) can be used to create a database connection:
 
-The following prerequisites are required before OS authentication can be used to create a database connection:
-
-- Your Insights deployment must be updated to Insights 2020.2 or later. For Insights in ArcGIS Enterprise, the upgrade must include the [additional steps](https://doc.arcgis.com/en/insights/latest/get-started/install-insights.htm#ESRI_SECTION2_3872EDDC891E4414953E71B9B7C1E4FA) to allow OS authentication for database connections if you are updating from Insights 2020.1 or earlier.
-- The domain user must be [granted delegation](#grant-delegation-to-the-Windows-domain-user) by the domain administrator.
+- Your Insights deployment must be updated to Insights 2020.2 or later. 
+- The domain user must be granted delegation by the domain administrator.
 - ArcGIS Enterprise must be configured to use [Integrated Windows Authentication](https://enterprise.arcgis.com/en/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (required for Insights in ArcGIS Enterprise only).
-
-## Grant delegation to the Windows domain user
 
 The domain administrator must grant delegation to a domain user. The domain user's account is used to delegate trust to other domain users.
 
