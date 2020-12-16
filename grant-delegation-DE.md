@@ -53,7 +53,7 @@ Führen Sie die folgenden Schritte aus, um einem Domänenbenutzer die Berechtigu
    * Windows: `C:\Windows\krb5.ini`
    * Linux: `/etc/krb5.conf`
 
-Geben Sie den Speicherort der Schlüsseltabellendatei in der krb5.ini- oder der krb5.conf-Datei im folgenden Format in einer Zeile an:
+   Geben Sie den Speicherort der Schlüsseltabellendatei in der krb5.ini- oder der krb5.conf-Datei im folgenden Format in einer Zeile an:
 
    * Windows: `default_keytab_name = file: C:\Windows\krb5.keytab`
    * Linux: `default_keytab_name=file:/etc/krb5.keytab`
