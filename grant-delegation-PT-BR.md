@@ -21,7 +21,6 @@ Use as etapas a seguir para conceder delegação a um usuário do domínio:
    Onde:
 
    * `<computerName>` é o nome de domínio completamente qualificado (FQDN) da máquina ArcGIS Server (por exemplo, servername.domain.com)
-
    * `<userName>` é o nome de usuário do domínio criado com permissões de delegação.
    
    Note o SPN das etapas posteriores.
@@ -31,7 +30,6 @@ Use as etapas a seguir para conceder delegação a um usuário do domínio:
    As propriedades seguintes devem ser utilizadas:
 
    * **Confie no usuário para delegação apenas aos serviços especificados**
-  
    * **Utilize qualquer protocolo de autenticação**
 
 4. Crie uma guia chave do domínio de usuário identificado.
@@ -43,9 +41,7 @@ Use as etapas a seguir para conceder delegação a um usuário do domínio:
    Onde:
  
    * `<SPN>` é o SPN criado na etapa anterior.
-
    * `<delegationUsername>` é o nome de usuário da conta de delegação escolhida.
-
    * `<delegationPassword>` é a senha da conta de delegação escolhida
 
    Utilize o seguinte bloco de código como exemplo:
@@ -54,14 +50,12 @@ Use as etapas a seguir para conceder delegação a um usuário do domínio:
 
 5. Verifique se o local da guia chave está especificado no arquivo de configuração Kerberos. O arquivo de configuração Kerberos deve estar localizado em um dos seguintes caminhos:
 
-   * Windows: C:\Windows\krb5.ini
-
-   * Linux: /etc/krb5.conf
+   * Windows: `C:\Windows\krb5.ini`
+   * Linux: `/etc/krb5.conf`
 
    Liste a localização do arquivo de guia chave no krb5.ini ou arquivo krb5.conf em uma linha utilizando o formato seguinte:
 
-   * Windows: default_keytab_name = file: C:\Windows\krb5.keytab
+   * Windows: `default_keytab_name = file: C:\Windows\krb5.keytab`
+   * Linux: `default_keytab_name=file:/etc/krb5.keytab`
 
-   * Linux: default_keytab_name=file:/etc/krb5.keytab
-
-   > <p>Anotação:<br>Se a configuração de Kerberos não sair, uma pode ser criada pelo administrador do domínio. Para mais informações, consulte [Criando um arquivo de configuração de Kerberos](https://links.esri.com/create-kerberos-config-file).</p>
+> Anotação:<br>Se a configuração de Kerberos não sair, uma pode ser criada pelo administrador do domínio. Para mais informações, consulte [Criando um arquivo de configuração de Kerberos](https://links.esri.com/create-kerberos-config-file).
