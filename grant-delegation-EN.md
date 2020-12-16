@@ -2,7 +2,7 @@
 
 [Database connections](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm) to Microsoft SQL Server databases have two possible authentication methods: SQL Server authentication and Windows authentication. SQL Server authentication uses a SQL Server user name and password to authenticate. Windows authentication uses a local Windows user account or trusted domain account.
 
-The following prerequisites are required before [OS authentication](https://doc.arcgis.com/en/insights/latest/administer/enable-os-authentication.htm) can be used to create a database connection:
+The following prerequisites are required before OS authentication can be used to create a database connection:
 
 - Your Insights deployment must be updated to Insights 2020.2 or later. 
 - The domain user must be granted delegation by the domain administrator.
@@ -59,3 +59,6 @@ List the key tab file location in the krb5.ini or krb5.conf file in a line using
    * Linux: default_keytab_name=file:/etc/krb5.keytab
 
 > Note:<br>If the Kerberos configuration does not exits, one can be created by the domain administrator. For more information, see [Creating a Kerberos configuration file](https://links.esri.com/create-kerberos-config-file).
+
+# Resources
+* [Enable OS authentication](https://doc.arcgis.com/en/insights/latest/administer/enable-os-authentication.htm)
