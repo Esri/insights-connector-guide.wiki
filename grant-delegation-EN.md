@@ -59,6 +59,3 @@ List the key tab file location in the krb5.ini or krb5.conf file in a line using
    * Linux: default_keytab_name=file:/etc/krb5.keytab
 
 > Note:<br>If the Kerberos configuration does not exits, one can be created by the domain administrator. For more information, see [Creating a Kerberos configuration file](https://links.esri.com/create-kerberos-config-file).
-
-# Resources
-* [Enable OS authentication](https://doc.arcgis.com/en/insights/latest/administer/enable-os-authentication.htm)
