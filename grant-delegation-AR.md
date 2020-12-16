@@ -61,8 +61,3 @@
 </ol>
 
 > <p dir='rtl' align='right'>ملاحظة:‏<br>في حالة عدم وجود تكوين Kerberos، يمكن إنشاء واحد بواسطة مسؤول المجال. للمزيد من المعلومات, راجع <a href="https://links.esri.com/create-kerberos-config-file">إنشاء ملف التكوين Kerberos</a>.</p>
-
-<h1 dir='rtl' align='right'>موارد</h1>
-<ul dir='rtl' align='right'>
-<li><a href="https://doc.arcgis.com/ar/insights/latest/administer/enable-os-authentication.htm">مكين مصادقة نظام التشغيل</a></li>
-</ul>
