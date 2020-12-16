@@ -1,20 +1,14 @@
-# Activer l’authentification du système d’exploitation
-
-> <p>Remarque:<br>L’authentification du système d’exploitation est actuellement disponible sur les systèmes d’exploitation Windows. L’authentification du système d’exploitation n’est pas disponible dans Insights desktop pour macOS.</p>
+# Accorder une délégation à un utilisateur du domaine Windows
 
 [Les connexions](https://doc.arcgis.com/fr/insights/latest/get-started/create-a-database-connection.htm) aux bases de données Microsoft SQL Server offrent deux méthodes d’authentification possibles : l’authentification SQL Server et l’authentification Windows. L’authentification SQL Server nécessite un nom d’utilisateur et un mot de passe SQL Server. L’authentification Windows utilise un compte d’utilisateur Windows local ou un compte de domaine de confiance.
 
-SQL Server s’appuie sur Windows pour authentifier les comptes d’utilisateurs Windows.
-
 Les conditions suivantes sont requises pour utiliser l’authentification du système d’exploitation afin de créer une connexion à une base de données :
 
-* Votre déploiement de Insights doit être mis à jour vers Insights 2020.2 ou version ultérieure. Pour Insights in ArcGIS Enterprise, la mise à niveau doit inclure les [étapes supplémentaires](https://doc.arcgis.com/fr/insights/latest/get-started/install-insights.htm#ESRI_SECTION2_3872EDDC891E4414953E71B9B7C1E4FA) pour autoriser l’authentification du système d’exploitation ou les connexions aux bases de données si vous procédez à la mise à jour depuis Insights 2020.1 ou version antérieure.
+* Votre déploiement de Insights doit être mis à jour vers Insights 2020.2 ou version ultérieure.
 
-* L’utilisateur du domaine doit bénéficier d’une [délégation accordée](#grant-delegation-to-the-Windows-domain-user) par l’administrateur du domaine.
+* L’utilisateur du domaine doit bénéficier d’une délégation accordée par l’administrateur du domaine.
 
 * ArcGIS Enterprise doit être configuré pour [utiliser l’authentification Windows intégrée](https://enterprise.arcgis.com/fr/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (obligatoire uniquement pour Insights in ArcGIS Enterprise).
-
-## <a name="grant-delegation-to-the-Windows-domain-user"></a>Accorder une délégation à un utilisateur du domaine Windows
 
 L’administrateur de domaine doit accorder une délégation à un utilisateur du domaine. Le compte d’utilisateur de domaine sert à déléguer la responsabilité à d’autres utilisateurs du domaine.
 
