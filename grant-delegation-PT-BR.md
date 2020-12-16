@@ -2,12 +2,10 @@
 
 [Conexões de banco de dados](https://doc.arcgis.com/pt-br/insights/latest/get-started/create-a-database-connection.htm) para bancos de dados Microsoft SQL Server têm dois métodos de autenticação possíveis: SQL Server autenticação e Windows autenticação. SQL Server a autenticação utiliza um SQL Server nome do usuário e senha para autenticar. Windows a autenticação utiliza uma conta de usuário local Windows ou conta de domínio confiável.
 
-SQL Server conta com Windows para autenticar as contas de usuário Windows.
-
 Os seguintes pré-requisitos são necessários antes que a autenticação do SO possa ser usada para criar uma conexão com o banco de dados:
 
-* Sua implantação do Insights deve ser atualizada para Insights 2020.2 ou posterior. Para Insights in ArcGIS Enterprise, a atualização deve incluir as [etapas adicionais](https://doc.arcgis.com/pt-br/insights/latest/get-started/install-insights.htm#ESRI_SECTION2_3872EDDC891E4414953E71B9B7C1E4FA) para permitir a autenticação do sistema operacional para conexões do banco de dados se você estiver atualizando de Insights 2020.1 ou anterior.
-* O usuário de domínio deve ter a [delegação concedida](#grant-delegation-to-the-Windows-domain-user) pelo administrador de domínio.
+* Sua implantação do Insights deve ser atualizada para Insights 2020.2 ou posterior.
+* O usuário de domínio deve ter a delegação concedida pelo administrador de domínio.
 * ArcGIS Enterprise deve ser configurado [utilize Autenticação Windows Integrada](https://enterprise.arcgis.com/pt-br/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (exigido somente para Insights in ArcGIS Enterprise).
 
 O administrador do domínio deve conceder a delegação a um usuário do domínio. A conta do usuário do domínio é usada para delegar confiança a outros usuários do domínio.
