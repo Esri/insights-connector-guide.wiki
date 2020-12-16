@@ -42,7 +42,7 @@
 </details>
 
 <details>
-<summary>日本語 Japanese</summary>
+<summary>日本語 (Japanese)</summary>
 <ul>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-JA">Windows ドメイン ユーザーへの委任付与</a></li>
 </ul>
