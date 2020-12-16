@@ -5,9 +5,7 @@ Für [Datenbankverbindungen](https://doc.arcgis.com/de/insights/latest/get-start
 Bevor mithilfe der Betriebssystem-Authentifizierung eine Datenbankverbindung erstellt werden kann, müssen die folgenden Voraussetzungen erfüllt sein:
 
 * Ihre Insights-Bereitstellung muss auf Insights 2020.2 oder höher aktualisiert werden.
-
 * Dem Domänenbenutzer muss vom Domänenadministrator die Berechtigung "Grant delegation" gewährt werden.
-
 * ArcGIS Enterprise muss für die [Verwendung der integrierten Windows-Authentifizierung](https://enterprise.arcgis.com/de/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) konfiguriert werden (nur für Insights in ArcGIS Enterprise erforderlich).
 
 Der Domänenadministrator muss dem Domänenbenutzer die Berechtigung "Grant delegation" gewähren. Das Konto des Domänenbenutzers wird verwendet, um eine Vertrauensstellung an andere Domänenbenutzer zu delegieren.
