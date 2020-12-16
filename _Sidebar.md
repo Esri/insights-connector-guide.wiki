@@ -8,7 +8,7 @@
 <details>
 <summary>عربى (Arabic)</summary>
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/enable-os-authentication-AR">تمكين مصادقة نظام التشغيل</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-AR">Windows منح تفويض لمستخدم المجال</a></li>
 </ul>
 </details>
 
