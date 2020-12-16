@@ -15,7 +15,7 @@
 <details>
 <summary>Portuguese (Brazil)</summary>
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/enable-os-authentication-PT-BR">Habilitar autenticação de SO</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-PT-BR">Conceda a delegação para o usuário de domínio Windows</a></li>
 </ul>
 </details>
 
