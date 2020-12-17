@@ -17,6 +17,7 @@
 <summary>Portuguese (Brazil)</summary>
 <ul>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-PT-BR">Conceda a delegação para o usuário de domínio Windows</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/register-insights-with-azure-PT-BR">Registre ArcGIS Insights com Microsoft Azure</a></li>
 </ul>
 </details>
 
