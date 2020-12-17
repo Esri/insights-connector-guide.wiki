@@ -47,3 +47,10 @@
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-JA">Windows ドメイン ユーザーへの委任付与</a></li>
 </ul>
 </details>
+
+<details>
+<summary>한국어 (Korean)</summary>
+<ul>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-KO">Windows 도메인 사용자에게 위임 권한 부여</a></li>
+</ul>
+</details>
