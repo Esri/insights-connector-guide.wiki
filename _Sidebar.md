@@ -79,6 +79,6 @@
 <details>
 <summary>Español (Spanish)</summary>
 <ul>
-<li><a href="URL">Title</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-ES">Otorgar delegación al usuario de dominio de Windows</a></li>
 </ul>
 </details>
