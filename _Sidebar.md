@@ -54,3 +54,31 @@
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-KO">Windows 도메인 사용자에게 위임 권한 부여</a></li>
 </ul>
 </details>
+
+<details>
+<summary>Polski (Polish)</summary>
+<ul>
+<li><a href="URL">Title</a></li>
+</ul>
+</details>
+
+<details>
+<summary>Pусский (Russian)</summary>
+<ul>
+<li><a href="URL">Title</a></li>
+</ul>
+</details>
+
+<details>
+<summary>简体中文 (Simplified Chinese)</summary>
+<ul>
+<li><a href="URL">Title</a></li>
+</ul>
+</details>
+
+<details>
+<summary>Español (Spanish)</summary>
+<ul>
+<li><a href="URL">Title</a></li>
+</ul>
+</details>
