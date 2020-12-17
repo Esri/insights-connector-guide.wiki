@@ -65,7 +65,7 @@
 <details>
 <summary>Pусский (Russian)</summary>
 <ul>
-<li><a href="URL">Title</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-RU">Предоставление полномочий пользователю домена Windows</a></li>
 </ul>
 </details>
 
