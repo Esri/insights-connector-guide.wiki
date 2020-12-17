@@ -72,7 +72,7 @@
 <details>
 <summary>简体中文 (Simplified Chinese)</summary>
 <ul>
-<li><a href="URL">Title</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-ZH-CN">向 Windows 域用户授予委托</a></li>
 </ul>
 </details>
 
