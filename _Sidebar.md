@@ -9,5 +9,8 @@
 </ul>
 
 ### Google BigQuery
+<ul>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/create-service-account-private-key">Create a service account and private key</a></li>
+</ul>
 
 ### Other connectors
