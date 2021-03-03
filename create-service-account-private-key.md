@@ -8,6 +8,21 @@ Google BigQuery uses service account authentication when you create a connection
 The email address from a service account is a required parameter to create a database connection to BigQuery. If you have an existing service account, you can use the corresponding email from that account. 
 
 Complete the following steps to create a service account: 
+1. Follow the link to [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard) and sign in, if necessary.
+2. On the side pane, click **IAM & Admin**.
+3. On the **IAM & Admin** pane, click **Service Accounts**. The **Service Accounts** page opens.
+4. Click **Create service account**. The **Create service account** page appears.
+5. For **Service account details**, provide the following information:
+   * **Service account name**-The name of the service account is used to create the service account email address. The **Service account ID** is generated automatically using the **Service account name**.
+   * **Service account description**-The service account description is optional and can be used to provide more information about how the service account should be used. For example, you could use the description `Authenticate BigQuery connections in ArcGIS Insights`.
+6. Click **Create**. The service account is created. The next step is **Grant this service account access to the project**.
+7. For **Grant this service account access to the project**, click the **Role** menu to view the available roles.
+8. In the menu, hover your pointer over **Basic**, then choose **Editor**, **Owner**, or **Viewer**. The role is applied to the service account.
+9. Click **Done**.
+
+The new service account appears in the table on the **Service accounts** page. The email associated to the service account you created will be used for the **Service account email** connection property when you create a connection to BigQuery.
+
+
 
 ## Create a private key
 A private key is also required to create a database connection to BigQuery. The private key must be created using the same service account used for the **Service account email** parameter. A new private key should be created for each BigQuery connection, rather than using an existing private key. The private key must be a JSON format.
