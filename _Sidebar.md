@@ -15,5 +15,6 @@
 
 ### Other connectors
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/create-connector-type-bundle">Create a connector type bundle</li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/create-connector-type-bundle">Create a connector type bundle</a>
+</li>
 </ul>
