@@ -1,3 +1,3 @@
 Welcome to the insights-connector-guide wiki!
 
-Topics are organized by language. Expand a language to view the available topics. More languages and topics will be added.
+The wiki contains topics to help you configure your connectors. Topics are organized by connector type.
