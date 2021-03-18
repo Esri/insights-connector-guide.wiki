@@ -17,4 +17,7 @@
 <ul>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/create-connector-type-bundle">Create a connector type bundle</a>
 </li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Configure-SQL-Clauses">Configure SQL Clauses</a>
+</li>
 </ul>
+
