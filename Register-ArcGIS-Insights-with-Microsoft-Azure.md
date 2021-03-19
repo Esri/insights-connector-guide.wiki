@@ -1,5 +1,3 @@
-# Register ArcGIS Insights with Microsoft Azure
-
 Before you can create a connection to Microsoft SharePoint or Microsoft OneDrive, your Microsoft 365 administrator must register Insights with Microsoft Azure. Once Insights is registered in Azure you can create connections to both [SharePoint](https://doc.arcgis.com/en/insights/latest/get-started/create-sharepoint-connection.htm) and [OneDrive](https://doc.arcgis.com/en/insights/latest/get-started/create-onedrive-connection.htm).
 
 1. Open Azure (https://portal.azure.com/#home).
