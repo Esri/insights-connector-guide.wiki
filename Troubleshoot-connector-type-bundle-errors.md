@@ -1,14 +1,10 @@
 Missing or invalid files in the connector type bundle will result in an error when adding a connector type. Use the following information to determine the cause of the errors and how to resolve them. In each instance, you must remove the connector type bundle before uploading a new one.
 
-* **This folder does not contain the required JDBC driver. Remove the folder and upload a folder with a valid JDBC driver.**: The JDBC driver for the database is either missing or invalid. 
+* **This folder does not contain the required JDBC driver. Remove the folder and upload a folder with a valid JDBC driver.**: The JDBC driver for the database is missing. Download the required driver, add it to the connector type bundle, and try adding the connector again. For information on which JDBC driver to use for your database, reference the database's help documentation or contact your database account manager.
 
-  If the JDBC driver is missing, download the required driver, add it to the connector bundle, and try adding the connector again. 
+* **This folder does not contain all of the required JDBC drivers. Remove the folder and upload a folder with all of the required files.**: One or more of the required JDBC driver files is missing from the connector type bundle. Verify which JDBC driver files are required, add the missing files to the connector type bundle, and try adding the connector again. For information on which JDBC driver files are required for your database, reference the database's help documentation or contact your database account manager.
 
-  If the bundle includes a JDBC driver, then the driver is invalid and must be replaced. Verify which JDBC driver and version is required, replace the invalid file in the bundle with a valid one, and try adding the connector again.
-
-* **This folder does not contain all of the required JDBC drivers. Remove the folder and upload a folder with all of the required files.**
-
-* **This folder contains an unsupported JDBC driver version. Remove the folder and upload a folder with a supported JDBC driver.**
+* **This folder contains an unsupported JDBC driver version. Remove the folder and upload a folder with a supported JDBC driver.**: The connector type bundle contains a JDBC driver, but it is an unsupported version. Verify which JDBC driver version is required for your database, replace the unsupported JDBC driver in the connector type bundle, and try adding the connector again. For information on which JDBC driver version is required for your database, reference the database's help documentation or contact your database account manager.
 
 * **This folder contains unsupported file types. Remove the folder and upload a folder with supported files.**
 
