@@ -5,7 +5,7 @@
 
 ### Microsoft OneDrive and SharePoint
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/register-insights-with-azure-EN">Register ArcGIS Insights with Microsoft Azure</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Register-ArcGIS-Insights-with-Microsoft-Azure">Register ArcGIS Insights with Microsoft Azure</a></li>
 </ul>
 
 ### Google BigQuery
