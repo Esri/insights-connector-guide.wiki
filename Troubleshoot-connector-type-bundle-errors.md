@@ -6,7 +6,7 @@ Missing or invalid files in the connector type bundle will result in an error wh
 
 * **This folder contains an unsupported JDBC driver version. Remove the folder and upload a folder with a supported JDBC driver.**: The connector type bundle contains a JDBC driver, but it is an unsupported version. Verify which JDBC driver version is required for your database, replace the unsupported JDBC driver in the connector type bundle, and try adding the connector again. For information on which JDBC driver version is required for your database, reference the database's help documentation or contact your database account manager.
 
-* **This folder contains unsupported file types. Remove the folder and upload a folder with supported files.**
+* **This folder contains unsupported file types. Remove the folder and upload a folder with supported files.**: One or more of the files in the connector type bundle is unsupported. Supported files include JDBC drivers and YAML files (dialect.yml and properties.yml). Remove any unsupported files from the bundle and try adding the connector again.
 
 * **The configuration file is missing or invalid. Remove the folder and upload a folder with a valid configuration file.**
 
