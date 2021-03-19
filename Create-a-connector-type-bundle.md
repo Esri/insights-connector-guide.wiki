@@ -1,5 +1,3 @@
-# Create a connector type bundle
-
 A connector type bundle is used to [add a connector type](https://doc.arcgis.com/en/insights/latest/administer/manage-connector-types.htm) for [additional database platforms](https://doc.arcgis.com/en/insights/latest/administer/supported-databases.htm#ESRI_SECTION1_63251BD89E994370B058A18396E1C1DC). A connector type bundle includes the following components:
 * A JDBC driver
 * A properties file (properties.yml)
@@ -15,7 +13,7 @@ Complete the following steps to create a connector type bundle:
 
 The connector type bundle can now be used to add a connector type.
 
-##  Tips for configuring the YAML files
+#  Tips for configuring the YAML files
 
 The properties.yml and dialect.yml file must be configured for the database connector you are adding. Use the following tips to help you configure the YAML files:
 * Not all database functions use the same syntax. You must replace the function syntax in the files with the correct syntax for the database connector you're adding. For example, the `DATEPART(month)` function in the template is replaced with `MONTH(date_column)` for MySQL databases.
