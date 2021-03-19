@@ -1,5 +1,3 @@
-# Grant delegation to the Windows domain user
-
 [Database connections](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm) to Microsoft SQL Server databases have two possible authentication methods: SQL Server authentication and Windows authentication. SQL Server authentication uses a SQL Server user name and password to authenticate. Windows authentication uses a local Windows user account or trusted domain account.
 
 The following prerequisites are required before OS authentication can be used to create a database connection:
