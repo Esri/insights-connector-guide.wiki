@@ -1,6 +1,6 @@
 ### OS authentication
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/grant-delegation-EN">Grant delegation to the Windows domain user</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Grant-delegation-to-the-Windows-domain-user">Grant delegation to the Windows domain user</a></li>
 </ul>
 
 ### Microsoft OneDrive and SharePoint
