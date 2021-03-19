@@ -10,12 +10,12 @@
 
 ### Google BigQuery
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Create-a-service-account-and-private-key">Create a service account and private key</a></li>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Create-a-connector-type-bundle">Create a service account and private key</a></li>
 </ul>
 
 ### Other connectors
 <ul>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/create-connector-type-bundle">Create a connector type bundle</a>
+<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Create-a-connector-type-bundle">Create a connector type bundle</a>
 </li>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Configure-SQL-Clauses">Configure SQL Clauses</a>
 </li>
