@@ -16,8 +16,8 @@ Missing or invalid files in the connector type bundle will result in an error wh
 
 * **The SQL dialect configuration file is invalid. Remove the folder and upload a folder with a valid SQL dialect configuration file.** The SQL dialect file (dialect.yml) has an invalid format. Use the sample files and refer to the comments when configuring the SQL dialect file. Remove the invalid file from the connector type bundle, add a valid file, and try adding the connector again.
 
-* **This folder contains multiple SQL dialect configuration files. Remove the folder and upload a folder with one SQL dialect configuration file.**
+* **This folder contains multiple SQL dialect configuration files. Remove the folder and upload a folder with one SQL dialect configuration file.**: The connector type bundle contains two or more SQL dialect files (dialect.yml). Remove the extra files from the bundle and try adding the connector again.
 
 * **The capabilities configuration file is missing or invalid. Remove the folder and upload a folder with a valid capabilities configuration file.**
 
-* **The database type could not be registered. Check your configuration files and try again.**
+* **The database type could not be registered. Check your configuration files and try again.**: An unknown error occurred in validating the connector type bundle.
