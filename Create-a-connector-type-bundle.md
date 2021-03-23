@@ -14,7 +14,7 @@ Complete the following steps to create a connector type bundle:
 The connector type bundle can now be used to add a connector type.
 
 # SQL dialect file
-The SQL dialect file (dialect.yml) defines the supported functions, input and output types, and expressions used for the database.
+The SQL dialect file (dialect.yml) defines the supported functions, capabilities, and expressions used for the database.
 
 # Properties file
 The properties file (properties.yml) defines the connection properties for the database, which are used when a member of your organization [creates a connection to the database](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm). 
