@@ -23,5 +23,5 @@ The properties file (properties.yml) defines the connection properties for the d
 
 The properties.yml and dialect.yml file must be configured for the database connector you are adding. Use the following tips to help you configure the YAML files:
 * Not all database functions use the same syntax. You must replace the function syntax in the files with the correct syntax for the database connector you're adding. For example, the `DATEPART(month)` function in the template is replaced with `MONTH(date_column)` for MySQL databases.
-* Replace all placeholders ($0, $1, $2, $3, $4, or $5) with the appropriate variables (for example, table or column) as described in the inline comments.
+* Replace all placeholders (`$0`, `$1`, `$2`, `$3`, `$4`, or `$5`) with the appropriate variables (for example, `table` or `column`) as described in the inline comments.
 * Test the function syntax by running queries against your database. If the query is successful, then the syntax is correct.
