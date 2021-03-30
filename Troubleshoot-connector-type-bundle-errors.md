@@ -12,7 +12,7 @@ Missing or invalid files in the connector type bundle will result in an error wh
 
 * **The SQL dialect configuration file is missing. Remove the folder and upload a folder with a SQL dialect configuration file.** The SQL dialect file (dialect.yml) is missing from the connector type bundle. Add a SQL dialect file to the connector type bundle and try adding the connector again.
 
-* **The SQL dialect configuration file is invalid. Remove the folder and upload a folder with a valid SQL dialect configuration file.** The SQL dialect file (dialect.yml) has an invalid format. Use the sample files and refer to the comments when configuring the SQL dialect file. Remove the invalid file from the connector type bundle, add a valid file, and try adding the connector again.
+* **The SQL dialect configuration file is invalid. Remove the folder and upload a folder with a valid SQL dialect configuration file.** The SQL dialect file (dialect.yml) has an invalid format (for example, incorrect indenting or unsupported symbols), is missing mandatory configuration, or has invalid property names or values. Use the sample files and refer to the comments when configuring the SQL dialect file. Remove the invalid file from the connector type bundle, add a valid file, and try adding the connector again.
 
 * **This folder contains multiple SQL dialect configuration files. Remove the folder and upload a folder with one SQL dialect configuration file.**: The connector type bundle contains two or more SQL dialect files (dialect.yml). Remove the extra files from the bundle and try adding the connector again.
 
