@@ -1,3 +1,5 @@
+> **Note:** A connector type bundle is not required for Google BigQuery, Microsoft SQL Server, Oracle, PostgreSQL, SAP HANA, or Snowflake. For these databases, only the vendor files (for example, JDBC driver) are required. For more information, see [Required vendor files](https://doc.arcgis.com/en/insights/latest/administer/vendor-files.htm).
+
 A connector type bundle is used to [add a connector type](https://doc.arcgis.com/en/insights/latest/administer/manage-connector-types.htm) for [additional database platforms](https://doc.arcgis.com/en/insights/latest/administer/supported-databases.htm#ESRI_SECTION1_63251BD89E994370B058A18396E1C1DC). A connector type bundle includes the following components:
 * A JDBC driver
 * A SQL dialect file (dialect.yml)
