@@ -41,4 +41,4 @@ Complete the following steps to create a private key:
 The private key file downloads to your computer. The file will be used in the **Private key** connection property when you create a connection to BigQuery.
 
 # Next steps
-Now that you have created a service account and private key, the next step is to create a connection to BigQuery. For more information, see [Create a database connection](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm).
+Now that you have created a service account and private key, the next steps are to [add a connector for BigQuery](https://doc.arcgis.com/en/insights/latest/administer/manage-connector-types.htm) and [create a database connection](https://doc.arcgis.com/en/insights/latest/get-started/create-a-database-connection.htm).
