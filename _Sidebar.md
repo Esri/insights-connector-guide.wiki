@@ -22,3 +22,9 @@
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Troubleshoot-connector-type-bundle-errors">Troubleshoot connector type bundle errors</a>
 </li>
 </ul>
+
+### Best practices
+<ul>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/Best-practices-when-working-with-cloud-databases">Best practices when working with cloud databases</a>
+</li>
+</ul>
