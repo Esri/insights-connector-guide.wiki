@@ -5,7 +5,7 @@ A SQL dialect file (dialect.yml) is required in a connector type bundle. Configu
 
 **Available placeholders**: `columns`
 
-**Examples:**
+**Examples**:
 * Without `FROM`: `SELECT ${columns}`
 * From `DUMMY`: `SELECT ${columns} FROM DUMMY`
 * From `DUAL`: `SELECT ${columns} FROM DUAL`
@@ -56,7 +56,7 @@ A SQL dialect file (dialect.yml) is required in a connector type bundle. Configu
 
 **Available configurations**: `true`, `false`
 
-**Examples:**
+**Examples**:
 * `spatialBinning: true` – Binned maps and heat maps will be available using datasets from the connector.
 * `spatialBinning: false` - Binned maps and heat maps will not be available using datasets from the connector.
 
@@ -66,7 +66,7 @@ A SQL dialect file (dialect.yml) is required in a connector type bundle. Configu
 
 **Available configurations**: `true`, `false`
 
-**Examples:**
+**Examples**:
 * `generateRender: true` – Choropleth maps and graduate symbols maps will be available using datasets from the connector.
 * `generateRender: false` - Choropleth maps and graduate symbols maps will not be available using datasets from the connector.
 
@@ -76,8 +76,8 @@ A SQL dialect file (dialect.yml) is required in a connector type bundle. Configu
 
 `geometricProperties` is required to calculate geometry for read-only connections, but not for read-write connections.
 
-Available configurations: `true`, `false`
+**Available configurations**: `true`, `false`
 
-Examples
-`geometricProperties: true` – Geometric properties will be available for spatial features for all connections using the connector type.
-`geometricProperties: false` – Geometric properties will be available for spatial features in read-write connections using the connector type, but will not be available for read-only connections.
+**Examples**:
+* `geometricProperties: true` – Geometric properties will be available for spatial features for all connections using the connector type.
+* `geometricProperties: false` – Geometric properties will be available for spatial features in read-write connections using the connector type, but will not be available for read-only connections.
