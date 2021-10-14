@@ -49,3 +49,22 @@ A SQL dialect file (dialect.yml) is required in a connector type bundle. Configu
         ) t
    WHERE RNR > ${offset} AND RNR <= ${limit} + ${offset}
    ```
+
+# `spatialBinning`
+`spatialBinning` is used to create bins for binned maps and heat maps. The database must support ST_X and ST_Y for `spatialBinning` to be set to `true`.
+
+**Available configurations**: `true`, `false`
+
+**Examples:**
+* `spatialBinning: true` – Binned maps and heat maps will be available using datasets from the connector.
+* `spatialBinning: false` - Binned maps and heat maps will not be available using datasets from the connector.
+
+
+# `generateRender`
+`generateRender` is used to render classifications for choropleth maps and graduate symbols maps. The database must support NULLIF, LOG10, and SUM for `generateRender` to be set to `true`.
+
+**Available configurations**: `true`, `false`
+
+**Examples:**
+* `generateRender: true` – Choropleth maps and graduate symbols maps will be available using datasets from the connector.
+* `generateRender: false` - Choropleth maps and graduate symbols maps will not be available using datasets from the connector.
