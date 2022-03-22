@@ -17,7 +17,23 @@
 <ul>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Create-a-connector-type-bundle">Create a connector type bundle</a>
 </li>
-<li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Configure-SQL-Clauses">Configure SQL Clauses</a>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/Identifier-Setting">Configure Identifier Setting</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/SQL-Capabilities">Configure SQL Capabilities</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/Window-Functions">Configure Window Functions</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/SQL-Clauses">Configure SQL Clauses</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/SQL-Functions">Configure SQL Functions</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/Column-Types">Configure Column Types</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/SQL-Placeholders">Configure JDBC Placeholders</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/String-Date-Conversion">Configure String Date Conversion</a>
+</li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/SQL-Error-States">Configure Error States</a>
 </li>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Troubleshoot-connector-type-bundle-errors">Troubleshoot connector type bundle errors</a>
 </li>
