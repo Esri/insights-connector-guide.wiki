@@ -37,6 +37,8 @@
 </li>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Troubleshoot-connector-type-bundle-errors">Troubleshoot connector type bundle errors</a>
 </li>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/Limitations">Limitations</a>
+</li>
 </ul>
 
 ### Best practices
