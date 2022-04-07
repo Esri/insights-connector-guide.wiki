@@ -5,6 +5,8 @@ Redshift does not support `generate_series` using date fields. Therefore, time s
 
 Redshift does not support `st_centroid`, which is required for the `findNearest` capability. Therefore, datasets from Redshift cannot be used as inputs for Find Nearest. You can copy the database dataset to your workbook and use the new dataset to run Find Nearest.
 
+Milliseconds will be truncated from date/time data in Redshift tables when used in Python and R scripts. Truncated date/time values may affect the accuracy of the results in some scripts.
+
 # MySQL
 MySQL does not support many spatial functions using geographic coordinate systems, including enable locations. Datasets with latitude and longitude coordinates, including World Geodetic System 1984 (SRID 4326), will not be drawn on a map. You can copy the database dataset to your workbook and use the new dataset to access all spatial functions.
 
