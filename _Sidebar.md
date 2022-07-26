@@ -15,6 +15,8 @@
 
 ### Other connectors
 <ul>
+<li><a href="https://github.com/Esri/insights-connector-guide/wiki/What's-new-in-the-configuration-files">What's new in the configuration files</a>
+</li>
 <li><a href="https://github.com/ArcGIS/insights-connector-guide/wiki/Create-a-connector-type-bundle">Create a connector type bundle</a>
 </li>
 <li><a href="https://github.com/Esri/insights-connector-guide/wiki/Identifier-Setting">Configure Identifier Setting</a>
