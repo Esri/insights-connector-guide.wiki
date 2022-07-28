@@ -2,7 +2,6 @@
 
 The following prerequisites are required before OS authentication can be used to create a database connection:
 
-*  Your Insights deployment must be updated to Insights 2020.2 or later. 
 *  The domain user must be granted delegation by the domain administrator.
 *  ArcGIS Enterprise must be configured to use [Integrated Windows Authentication](https://enterprise.arcgis.com/en/portal/latest/administer/windows/use-integrated-windows-authentication-with-your-portal.htm) (required for Insights in ArcGIS Enterprise only).
 
