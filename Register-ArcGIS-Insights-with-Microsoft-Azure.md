@@ -36,8 +36,7 @@ Before you can create a connection to Microsoft SharePoint or Microsoft OneDrive
 
 14. Under **AllSites**, select **AllSites.Read**. Under **MyFiles**, select **MyFiles.Read**.
 
-**Note:**
-Only SharePoint sites for which you have been granted access by the SharePoint administrator will be available in Insights. 
+> Note:<br>Only SharePoint sites for which you have been granted access by the SharePoint administrator will be available in Insights. 
 
 15. Close the **Request API permissions** window.
 
