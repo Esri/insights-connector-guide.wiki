@@ -1,3 +1,25 @@
+### Insights 2022.3 (November 2022)
+
+**setsql capabilities**
+
+The following new properties were added to the **setsql capabilities** section of the `dialect.yml` file for Snowflake connectors:
+- `linestring_geography`: Used to construct linestrings if your dialect supports geography type. 
+   Example:
+  ` name: linestring_geography`
+   `sql: ST_MAKELINE($0, $1)`
+- `make_point_geography`: Used to construct points if your dialect supports geography type.
+   Example:
+   `name: make_point_geography`
+   `sql: CASE WHEN $0 BETWEEN -180 AND 180 AND $1 BETWEEN -90 AND 90 THEN ST_POINT($0, $1) END`
+
+**sql functions**
+
+The following new properties can be configured in the **sql functions** section of the `dialect.yml` file:
+- `support mixed srids operations`: A Boolean property that determines if the dialect supports spatial operations between different SRIDs. Accepted values are `true `(default) and `false`.
+- `support mixed spatial types operations`: A Boolean property that determines if the dialect supports spatial operations between geometries and geographies. Accepted values are `true` and `false` (default).
+
+
+
 ### Insights 2022.2 (July 2022)
 
 The following new properties were added to the `dialect.yml` file:
