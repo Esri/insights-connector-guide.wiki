@@ -1,3 +1,12 @@
+### Insights 2023.1 (April 2023)
+
+The following new property was added to the **sql clause** section of the `dialect.yml` file:
+- `alter column to not null`: A clause that modifies an existing column so that it cannot include null values. Accepted parameters are column name (required) and type (optional). <br>
+   Example (name only): `alter column to not null: ALTER COLUMN ${name} SET NOT NULL`<br>
+   Example (name and type): `alter column to not null: ALTER COLUMN ${name}${type} NOT NULL`
+
+
+
 ### Insights 2022.3 (November 2022)
 
 **setsql capabilities**
